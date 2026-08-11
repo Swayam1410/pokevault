@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéVault | Pokémon Cards Marketplace & Trade Hub</title>
+
+  <!-- Google Fonts: Syne, Plus Jakarta Sans, Cinzel (Classic Numbers & Prices), Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- React 18 & ReactDOM 18 CDN UMD Globals -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+
+  <!-- Browser Require Shim for UMD React Globals -->
+  <script>
+    window.require = function(mod) {
+      if (mod === 'react') return window.React;
+      if (mod === 'react-dom' || mod === 'react-dom/client') return window.ReactDOM;
+      return window[mod];
+    };
+  </script>
+
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- Compiled React App Bundle -->
+  <script src="bundle.js"></script>
+</body>
+</html>
